@@ -1,0 +1,21 @@
+import QtQuick 2.9
+import QtQuick.Controls 2.2
+
+import "showItems"
+import "../../AppUI"
+import "../../components"
+import "../../settings"
+import "../../translator"
+
+AppPage {
+    id: enWordGroupPage
+
+    property bool canStitch: true
+    property alias dicData: enWordGroupItem.dicData
+    property alias contentValue: enWordGroupItem.contentValue
+
+    EnWordGroupItem {
+        id: enWordGroupItem
+        enableStitchBtn: canStitch
+    }
+}
